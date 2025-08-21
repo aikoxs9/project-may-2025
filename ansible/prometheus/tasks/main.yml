@@ -58,3 +58,7 @@
     name: prometheus
     start: started
     enabled: yes 
+  retrise: 2 
+  delay: 10 
+  register: result 
+  until: result is succeeded 
